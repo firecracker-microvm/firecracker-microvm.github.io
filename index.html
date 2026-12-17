@@ -126,7 +126,7 @@
               <div class="m-benefit-num">1</div>
               <div class="m-benefit-text">
                 <h4>Security by Minimalism</h4>
-                <p>Only 5 emulated devices. Minimal attack surface with KVM-based isolation.</p>
+                <p>A minimal, virtio-based device model. Small attack surface with KVM-based isolation.</p>
               </div>
             </div>
             <div class="m-benefit-item">
@@ -321,13 +321,14 @@
               Firecracker is an
               <a href="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace">alternative to QEMU</a>
               that is purpose-built for running serverless functions and containers safely and efficiently, and nothing
-              more. Firecracker is written in Rust, provides a minimal required device model to the guest operating
-              system while excluding non-essential functionality (only 5 emulated devices are available: virtio-net,
-              virtio-block, virtio-vsock, serial console, and a minimal keyboard controller used only to stop the
-              microVM). This, along with a streamlined kernel loading process enables a &lt; 125 ms startup time and a
-              &lt; 5 MiB memory footprint. The Firecracker process also provides a RESTful control API, handles resource
-              rate limiting for microVMs, and provides a microVM metadata service to enable the sharing of configuration
-              data between the host and guest.
+              more. Firecracker is written in Rust and provides a minimal required device model to the guest operating
+              system while excluding non-essential functionality. The main devices are virtio network, block and vsock
+              devices, a serial console and a minimal keyboard controller used only to stop the microVM. Other virtio
+              devices, such as entropy and memory ballooning, are supported as well. This minimal device model, along
+              with a streamlined kernel loading process, enables a &lt; 125 ms startup time and a &lt; 5 MiB memory
+              footprint. The Firecracker process also provides a RESTful control API, handles resource rate limiting for
+              microVMs, and provides a microVM metadata service to enable the sharing of configuration data between the
+              host and guest.
             </section>
           </article>
           <article class="m-item">
