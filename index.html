@@ -45,9 +45,13 @@
               <div class="m-card">
                 <span class="m-badge m-badge--fire">Open Source</span>
                 <h3>Firecracker VMM</h3>
-                <p>Build your own microVM infrastructure. Full control, Apache 2.0 licensed.</p>
+                <p>
+                  Build your own microVM infrastructure with full control: on Linux hosts with KVM, or on Amazon EC2
+                  without bare metal, using AWS Nitro Sandboxes. Apache 2.0 licensed.
+                </p>
                 <div class="m-card-buttons">
                   <a href="https://github.com/firecracker-microvm/firecracker" class="m-card-btn sta-hoverOFF">GitHub</a>
+                  <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/README.md" class="m-card-btn sta-hoverOFF">Nitro Sandboxes</a>
                 </div>
               </div>
               <div class="m-card">
@@ -97,6 +101,8 @@
                 multi-tenant container and function-based services. It enables you to deploy workloads in lightweight
                 virtual machines (microVMs) that provide enhanced security and workload isolation over traditional VMs,
                 while enabling the speed and resource efficiency of containers.
+                It runs microVMs on KVM. On Amazon EC2 it can also launch AWS Nitro Sandboxes: lightweight VMs that the
+                AWS Nitro System isolates from each other, on virtualized instance types rather than bare metal.
               </p>
             </section>
             <span class="m-tag m-tag--fire">Open Source &middot; Apache 2.0</span>
@@ -126,7 +132,10 @@
               <div class="m-benefit-num">1</div>
               <div class="m-benefit-text">
                 <h4>Security by Minimalism</h4>
-                <p>A minimal, virtio-based device model. Small attack surface with KVM-based isolation.</p>
+                <p>
+                  A minimal, virtio-based device model. Small attack surface. Isolation is enforced by KVM, or by the
+                  AWS Nitro System in a Nitro Sandbox.
+                </p>
               </div>
             </div>
             <div class="m-benefit-item">
@@ -243,6 +252,16 @@
             second line of defense in case the virtualization barrier is ever compromised.
           </p>
           <p>
+            On Amazon EC2, Firecracker can also launch
+            <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html">AWS Nitro Sandboxes</a>
+            instead of KVM microVMs. They run on
+            <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html#nitro-sandboxes-considerations">supported virtualized instance types</a>
+            , without bare metal or nested virtualization. Firecracker uses the Nitro Enclaves driver in place of KVM,
+            and keeps its REST API, its jailer and its virtio block, network and vsock devices. In confidential mode,
+            the default, the parent instance (the EC2 instance that launches the Nitro Sandbox) can't access its memory,
+            and the Nitro Sandbox can attest to the image it booted.
+          </p>
+          <p>
             Firecracker is generally available on
             <a href="https://github.com/firecracker-microvm/firecracker#tested-platforms">
               64-bit Intel, AMD and Arm CPUs with support for hardware virtualization.
@@ -290,6 +309,22 @@
             <section>
               The Firecracker VMM is built to be processor agnostic. 64-bit Intel, AMD and Arm CPUs with hardware
               virtualization support are generally available for production workloads.
+            </section>
+          </article>
+          <article class="m-item">
+            <header>Can I run Firecracker on Amazon EC2 without a bare metal instance?</header>
+            <section>
+              Yes. Starting with v1.18, Firecracker can launch
+              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html">AWS Nitro Sandboxes</a>
+              on
+              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html#nitro-sandboxes-considerations">supported instance types</a>
+              with Intel, AMD and AWS Graviton processors. Some KVM features aren't available in a Nitro Sandbox,
+              including snapshots, pause/resume and memory overcommit, and the guest and parent kernels have
+              requirements of their own. See the
+              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/comparison-with-kvm.md">comparison with KVM microVMs</a>
+              and the
+              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/getting-started.md">getting started guide</a>
+              .
             </section>
           </article>
           <article class="m-item">
