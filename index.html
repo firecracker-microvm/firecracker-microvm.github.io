@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
     <meta charset="UTF-8" />
@@ -38,7 +38,8 @@
             <div class="m-hero-left">
               <div class="m-title">Secure and fast microVMs for serverless computing</div>
               <p class="m-subtitle">
-                Firecracker is an open source virtualization technology that is purpose-built for creating and managing secure, multi-tenant container and function-based services.
+                Firecracker is an open source virtualization technology that is purpose-built for creating and managing
+                secure, multi-tenant container and function-based services.
               </p>
             </div>
             <div class="m-hero-right">
@@ -50,16 +51,29 @@
                   without bare metal, using AWS Nitro Sandboxes. Apache 2.0 licensed.
                 </p>
                 <div class="m-card-buttons">
-                  <a href="https://github.com/firecracker-microvm/firecracker" class="m-card-btn sta-hoverOFF">GitHub</a>
-                  <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/README.md" class="m-card-btn sta-hoverOFF">Nitro Sandboxes</a>
+                  <a href="https://github.com/firecracker-microvm/firecracker" class="m-card-btn sta-hoverOFF"
+                    >GitHub</a
+                  >
+                  <a
+                    href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/README.md"
+                    class="m-card-btn sta-hoverOFF"
+                    >Nitro Sandboxes</a
+                  >
                 </div>
               </div>
               <div class="m-card">
                 <span class="m-badge m-badge--lambda">Fully Managed</span>
                 <h3>AWS Lambda MicroVMs</h3>
-                <p>Serverless compute primitive with VM-level isolation, near-instant launch and resume speeds, and state preservation.</p>
+                <p>
+                  Serverless compute primitive with VM-level isolation, near-instant launch and resume speeds, and state
+                  preservation.
+                </p>
                 <div class="m-card-buttons">
-                  <a href="https://aws.amazon.com/lambda/lambda-microvms/" class="m-card-btn m-card-btn--lambda sta-hoverOFF">Docs</a>
+                  <a
+                    href="https://aws.amazon.com/lambda/lambda-microvms/"
+                    class="m-card-btn m-card-btn--lambda sta-hoverOFF"
+                    >Docs</a
+                  >
                   <a href="https://s12d.com/mvmws" class="m-card-btn m-card-btn--lambda sta-hoverOFF">Workshop</a>
                 </div>
               </div>
@@ -100,9 +114,9 @@
                 Firecracker is an open source virtualization technology purpose-built for creating and managing secure,
                 multi-tenant container and function-based services. It enables you to deploy workloads in lightweight
                 virtual machines (microVMs) that provide enhanced security and workload isolation over traditional VMs,
-                while enabling the speed and resource efficiency of containers.
-                It runs microVMs on KVM. On Amazon EC2 it can also launch AWS Nitro Sandboxes: lightweight VMs that the
-                AWS Nitro System isolates from each other, on virtualized instance types rather than bare metal.
+                while enabling the speed and resource efficiency of containers. It runs microVMs on KVM. On Amazon EC2
+                it can also launch AWS Nitro Sandboxes: lightweight VMs that the AWS Nitro System isolates from each
+                other, on virtualized instance types rather than bare metal.
               </p>
             </section>
             <span class="m-tag m-tag--fire">Open Source &middot; Apache 2.0</span>
@@ -111,10 +125,10 @@
             <header><span class="m-dot m-dot--lambda"></span> AWS Lambda MicroVMs</header>
             <section>
               <p>
-                For teams that want the capabilities of Firecracker without managing infrastructure, Lambda MicroVMs is a fully
-                managed serverless compute primitive. Built on the same Firecracker virtualization powering 15 trillion+
-                monthly Lambda function invocations, it provides isolated sandboxes with near-instant launch, state persistence
-                for up to 8 hours, and automatic suspend/resume. No capacity planning required.
+                For teams that want the capabilities of Firecracker without managing infrastructure, Lambda MicroVMs is
+                a fully managed serverless compute primitive. Built on the same Firecracker virtualization powering 15
+                trillion+ monthly Lambda function invocations, it provides isolated sandboxes with near-instant launch,
+                state persistence for up to 8 hours, and automatic suspend/resume. No capacity planning required.
               </p>
             </section>
             <span class="m-tag m-tag--lambda">Fully Managed &middot; Serverless</span>
@@ -175,7 +189,10 @@
               <div class="m-benefit-num">3</div>
               <div class="m-benefit-text">
                 <h4>Elastic Scaling</h4>
-                <p>Vertically scale up to 4x baseline during peak. Per-second billing, and no compute charges while suspended.</p>
+                <p>
+                  Vertically scale up to 4x baseline during peak. Per-second billing, and no compute charges while
+                  suspended.
+                </p>
               </div>
             </div>
           </article>
@@ -238,8 +255,8 @@
             same machine. This means that every function, container, or container group can be encapsulated with a
             virtual machine barrier, enabling workloads from different customers to run on the same machine, without any
             tradeoffs to security or efficiency. Firecracker is an
-            <a href="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace">alternative to QEMU</a>
-            , an established VMM with a general purpose and broad feature set that allows it to host a variety of guest
+            <a href="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace">alternative to QEMU</a>, an
+            established VMM with a general purpose and broad feature set that allows it to host a variety of guest
             operating systems.
           </p>
           <p>
@@ -255,26 +272,30 @@
           </p>
           <p>
             On Amazon EC2, Firecracker can also launch
-            <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html">AWS Nitro Sandboxes</a>
+            <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html"
+              >AWS Nitro Sandboxes</a
+            >
             instead of KVM microVMs. They run on
-            <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html#nitro-sandboxes-considerations">supported virtualized instance types</a>
-            , without bare metal or nested virtualization. Firecracker uses the Nitro Enclaves driver in place of KVM,
+            <a
+              href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html#nitro-sandboxes-considerations"
+              >supported virtualized instance types</a
+            >, without bare metal or nested virtualization. Firecracker uses the Nitro Enclaves driver in place of KVM,
             and keeps its REST API, its jailer and its virtio block, network and vsock devices. In confidential mode,
             the default, the parent instance (the EC2 instance that launches the Nitro Sandbox) can't access its memory,
             and the Nitro Sandbox can attest to the image it booted.
             <a href="https://docs.aws.amazon.com/eks/latest/userguide/sandboxing.html">Amazon EKS</a>
             and
-            <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html">Amazon ECS</a>
+            <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html"
+              >Amazon ECS</a
+            >
             use Firecracker for isolated and confidential pods and tasks, each in its own Nitro Sandbox.
           </p>
           <p>
             Firecracker is generally available on
-            <a href="https://github.com/firecracker-microvm/firecracker#tested-platforms">
-              64-bit Intel, AMD and Arm CPUs with support for hardware virtualization.
-            </a>
-            Our latest roadmap can be found
-            <a href="https://github.com/orgs/firecracker-microvm/projects/42">here</a>
-            .
+            <a href="https://github.com/firecracker-microvm/firecracker#tested-platforms"
+              >64-bit Intel, AMD and Arm CPUs with support for hardware virtualization</a
+            >. Our latest roadmap can be found
+            <a href="https://github.com/orgs/firecracker-microvm/projects/42">here</a>.
           </p>
         </section>
       </article>
@@ -290,9 +311,8 @@
               <a href="https://aws.amazon.com/lambda/">AWS Lambda</a>
               to improve resource utilization and customer experience, while providing the security and isolation
               required of public cloud infrastructure. Firecracker started from Chromium OS's Virtual Machine Monitor,
-              <a href="https://github.com/google/crosvm">crosvm</a>
-              , an open source VMM written in Rust. Today, crosvm and Firecracker have diverged to serve very different
-              customer needs.
+              <a href="https://github.com/google/crosvm">crosvm</a>, an open source VMM written in Rust. Today, crosvm
+              and Firecracker have diverged to serve very different customer needs.
               <a href="https://github.com/rust-vmm">Rust-vmm</a>
               is an open source community where we collaborate with crosvm and other groups and individuals to build and
               share quality Rust virtualization components.
@@ -305,9 +325,9 @@
               <a href="https://aws.amazon.com/serverless/">serverless</a>
               experience. At launch we used per-customer EC2 instances to provide strong security and isolation between
               customers. As Lambda grew, we saw the need for technology to provide a highly secure, flexible, and
-              efficient runtime environment for services like Lambda. Using our experience building isolated
-              EC2 instances with hardware virtualization technology, we started an effort to build a VMM that was
-              tailored to run serverless functions and integrate with container ecosystems.
+              efficient runtime environment for services like Lambda. Using our experience building isolated EC2
+              instances with hardware virtualization technology, we started an effort to build a VMM that was tailored
+              to run serverless functions and integrate with container ecosystems.
             </section>
           </article>
           <article class="m-item">
@@ -321,16 +341,26 @@
             <header>Can I run Firecracker on Amazon EC2 without a bare metal instance?</header>
             <section>
               Yes. Starting with v1.18, Firecracker can launch
-              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html">AWS Nitro Sandboxes</a>
+              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html"
+                >AWS Nitro Sandboxes</a
+              >
               on
-              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html#nitro-sandboxes-considerations">supported instance types</a>
+              <a
+                href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html#nitro-sandboxes-considerations"
+                >supported instance types</a
+              >
               with Intel, AMD and AWS Graviton processors. Some KVM features aren't available in a Nitro Sandbox,
               including snapshots, pause/resume and memory overcommit, and the guest and parent kernels have
               requirements of their own. See the
-              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/comparison-with-kvm.md">comparison with KVM microVMs</a>
+              <a
+                href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/comparison-with-kvm.md"
+                >comparison with KVM microVMs</a
+              >
               and the
-              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/getting-started.md">getting started guide</a>
-              .
+              <a
+                href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/getting-started.md"
+                >getting started guide</a
+              >.
             </section>
           </article>
           <article class="m-item">
@@ -341,11 +371,14 @@
               is fully managed, with no instances or networking to manage.
               <a href="https://docs.aws.amazon.com/eks/latest/userguide/sandboxing.html">Amazon EKS</a>
               and
-              <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html">Amazon ECS</a>
-              use Firecracker for isolated and confidential pods and tasks, each in its own Nitro Sandbox. With your
-              own orchestrator, you run Firecracker yourself: on Amazon EC2 instances with
-              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html">Nitro Sandboxes</a>
-              , or with KVM on bare metal instances and your own hardware.
+              <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html"
+                >Amazon ECS</a
+              >
+              use Firecracker for isolated and confidential pods and tasks, each in its own Nitro Sandbox. With your own
+              orchestrator, you run Firecracker yourself: on Amazon EC2 instances with
+              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html"
+                >Nitro Sandboxes</a
+              >, or with KVM on bare metal instances and your own hardware.
             </section>
           </article>
           <article class="m-item">
@@ -355,19 +388,15 @@
           <article class="m-item">
             <header>Can Firecracker be used within the container ecosystem?</header>
             <section>
-              Yes. Firecracker is used by/integrated with (in alphabetical order):
-              containerd via
+              Yes. Firecracker is used by/integrated with (in alphabetical order): containerd via
               <a href="https://github.com/firecracker-microvm/firecracker-containerd">firecracker-containerd</a>,
-              <a href="https://e2b.dev">E2B</a>,
-              <a href="https://fly.io">Fly.io</a>,
-              <a href="https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md">Kata Containers</a>,
-              <a href="https://www.koyeb.com">Koyeb</a>,
-              <a href="https://northflank.com">Northflank</a>,
+              <a href="https://e2b.dev">E2B</a>, <a href="https://fly.io">Fly.io</a>,
+              <a href="https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md"
+                >Kata Containers</a
+              >, <a href="https://www.koyeb.com">Koyeb</a>, <a href="https://northflank.com">Northflank</a>,
               <a href="https://opennebula.io/firecracker/">OpenNebula</a>,
-              <a href="https://www.pandastack.ai">PandastackAI</a>,
-              <a href="https://www.qovery.com">Qovery</a>,
-              <a href="https://github.com/solo-io/unik">UniK</a>,
-              <a href="https://webapp.io">webapp.io</a>, and
+              <a href="https://www.pandastack.ai">PandastackAI</a>, <a href="https://www.qovery.com">Qovery</a>,
+              <a href="https://github.com/solo-io/unik">UniK</a>, <a href="https://webapp.io">webapp.io</a>, and
               <a href="https://github.com/astro/microvm.nix">microvm.nix</a>.
             </section>
           </article>
@@ -392,10 +421,9 @@
             <section>
               Firecracker supports Linux host and guest operating systems. The currently supported host and guest kernel
               versions are listed in the
-              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/kernel-policy.md">
-                kernel support policy
-              </a>
-              .
+              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/kernel-policy.md"
+                >kernel support policy</a
+              >.
             </section>
           </article>
           <article class="m-item">
@@ -405,8 +433,8 @@
               <a href="https://github.com/firecracker-microvm/firecracker/blob/main/LICENSE">licensed</a>
               under Apache License, version 2.0, allowing you to freely use, copy, and distribute your changes under the
               terms of your choice. Read more about the
-              <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 license</a>
-              . Crosvm code sections are licensed under a
+              <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 license</a>. Crosvm code sections are
+              licensed under a
               <a href="https://opensource.org/licenses/BSD-3-Clause">BSD-3-Clause license</a>
               that also allows you to use, copy, and distribute your changes under the terms of your choice.
             </section>
@@ -416,18 +444,13 @@
             <section>
               Firecracker is an AWS open source project that encourages contributions from customers and the developer
               community. Any contribution is welcome as long as it aligns with our
-              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/CHARTER.md">charter</a>
-              . You can learn more about how to contribute in
-              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/CONTRIBUTING.md">
-                CONTRIBUTING.md
-              </a>
-              . You can chat with others in the community on the
-              <a
-                href="https://join.slack.com/t/firecracker-microvm/shared_invite/zt-3v81btcpe-usCf8Qk7k1gUlSAEKKdYMg"
-              >
-                Firecracker Slack workspace
-              </a>
-              .
+              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/CHARTER.md">charter</a>. You can
+              learn more about how to contribute in
+              <a href="https://github.com/firecracker-microvm/firecracker/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a
+              >. You can chat with others in the community on the
+              <a href="https://join.slack.com/t/firecracker-microvm/shared_invite/zt-3v81btcpe-usCf8Qk7k1gUlSAEKKdYMg"
+                >Firecracker Slack workspace</a
+              >.
             </section>
           </article>
         </div>
