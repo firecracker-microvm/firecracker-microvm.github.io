@@ -977,6 +977,7 @@ img {
 .mdl-learn .m-grid {
   margin: 26px -9px 98px;
   display: flex;
+  flex-wrap: wrap;
 }
 .mdl-learn .m-item {
   border-radius: 6px;
