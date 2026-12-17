@@ -262,6 +262,10 @@
             and keeps its REST API, its jailer and its virtio block, network and vsock devices. In confidential mode,
             the default, the parent instance (the EC2 instance that launches the Nitro Sandbox) can't access its memory,
             and the Nitro Sandbox can attest to the image it booted.
+            <a href="https://docs.aws.amazon.com/eks/latest/userguide/sandboxing.html">Amazon EKS</a>
+            and
+            <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html">Amazon ECS</a>
+            use Firecracker for isolated and confidential pods and tasks, each in its own Nitro Sandbox.
           </p>
           <p>
             Firecracker is generally available on
@@ -327,6 +331,21 @@
               and the
               <a href="https://github.com/firecracker-microvm/firecracker/blob/main/docs/nitro-sandboxes/getting-started.md">getting started guide</a>
               .
+            </section>
+          </article>
+          <article class="m-item">
+            <header>How can I use Firecracker on AWS?</header>
+            <section>
+              There are several ways, depending on how much you want to run yourself.
+              <a href="https://aws.amazon.com/lambda/lambda-microvms/">AWS Lambda MicroVMs</a>
+              is fully managed, with no instances or networking to manage.
+              <a href="https://docs.aws.amazon.com/eks/latest/userguide/sandboxing.html">Amazon EKS</a>
+              and
+              <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/isolated-confidential-tasks.html">Amazon ECS</a>
+              use Firecracker for isolated and confidential pods and tasks, each in its own Nitro Sandbox. With your
+              own orchestrator, you run Firecracker yourself: on Amazon EC2 instances with
+              <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nitro-sandboxes.html">Nitro Sandboxes</a>
+              , or with KVM on bare metal instances and your own hardware.
             </section>
           </article>
           <article class="m-item">
